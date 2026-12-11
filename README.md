@@ -30,3 +30,6 @@ To run exe file to test, go to SourceCode/Build/ChasingArena.exe
 # ⭐ Architecture Diagram
 
 [![Architecture diagram of victor-lee-123/ai-q-learning-project](https://gitdiagram.com/victor-lee-123/ai-q-learning-project/diagram.png)](https://gitdiagram.com/victor-lee-123/ai-q-learning-project?utm_source=readme&utm_medium=picture)
+
+<img width="2204" height="4980" alt="victor-lee-123-AI-Q-Learning-Project-diagram" src="https://github.com/user-attachments/assets/a28357f3-b129-4c8d-aa9e-f9ec78eded3c" />
+
